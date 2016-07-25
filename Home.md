@@ -2,6 +2,8 @@
 
 
 NoSQL approach:
+https://www.dropbox.com/s/3y6pj87g3o8386m/Slide1.jpg?dl=0
+![](https://www.dropbox.com/s/3y6pj87g3o8386m/Slide1.jpg?dl=0)
 ![](https://drive.google.com/file/d/0B6jyUZ0K1Q7VRVV3a2tjc0c5WlE/view?pref=2&pli=1)
 ![](https://www.havenondemand.com/sample-content/images/faceDetectionExample1.jpg)
 SQL approach:
