@@ -2,7 +2,7 @@ The objective of this project is to pull civic data into a repository where we c
 
 
 NoSQL approach:
-
+![](https://drive.google.com/file/d/0B6jyUZ0K1Q7VRVV3a2tjc0c5WlE/view?pref=2&pli=1)
 ![](https://www.havenondemand.com/sample-content/images/faceDetectionExample1.jpg)
 SQL approach:
 
