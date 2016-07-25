@@ -8,3 +8,4 @@ https://www.dropbox.com/s/3y6pj87g3o8386m/Slide1.jpg?dl=0
 ![](https://www.havenondemand.com/sample-content/images/faceDetectionExample1.jpg)
 SQL approach:
 
+![Intersection Analytics](https://www.dropbox.com/s/hvys0sitlav1rr6/pic%20describing%20intersections.jpg?dl=0)
